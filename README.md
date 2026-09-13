@@ -1,12 +1,9 @@
-# Osu! Randomizer
-Welcome to the second Version of the Osu! Randomizer.  
-You don't need to host Osu! Randomizer yourself, just invite the bot to your server and he's up and running!  
-The Bot is written in C#
+# Osu! Randomizer (discontinued)
+Thank you so much for using the bot over the years ❤️  
+Osu! Randomizer was used by 866 Servers
 
 ### What is Osu! Randomizer
 Osu! Randomizer is a Discord Bot designed to allow you easy access to random Beatmaps.  
-Get Osu! Randomizer [here](https://discord.com/oauth2/authorize?client_id=654332742061916161&permissions=2147502080&scope=bot%20applications.commands)!
-
 
 ### Guide
 [Commands💬](https://github.com/de-MMXIV/Osu-Randomizer/blob/master/docs/Commands.md)
