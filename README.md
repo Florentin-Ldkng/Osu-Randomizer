@@ -1,4 +1,4 @@
-# Osu! Randomizer (discontinued)
+# Osu! Randomizer (Sunset)
 Thank you so much for using the bot over the years ❤️  
 Osu! Randomizer was used by 866 Servers
 
